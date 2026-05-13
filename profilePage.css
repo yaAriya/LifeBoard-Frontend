@@ -1,0 +1,142 @@
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.page-container {
+  margin: 0 auto;
+  padding-top: 1%;
+  padding-left: 1%;
+  padding-right: 1%;
+  padding-bottom: 100px;
+  max-width: 1600p;
+  height: auto;
+  min-height: 744px;
+  color: #06141B;
+  background-color: #F2f2f2;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  border-bottom: 3px solid white;
+  padding-bottom: 15px;
+  margin: 0% 0% 2% 1%;
+}
+
+.navigation-item {
+  margin: 1% 2% 0% 0%;
+  font-size: 20px;
+}
+
+.navigation-link {
+  color: #06141B;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 1% 1% 0% 2%;
+  font-size: 35px;
+  color: #06141B;
+}
+
+.form-control {
+  margin: 1% 0% 0% 2.5%;
+  width: auto;
+  min-width: 48%;
+  border-radius: 30px;
+}
+
+.notification-ikon {
+  margin: 1% 0% 0% 2%;
+}
+
+.house-icon {
+  margin: 1% 0% 0% 0%;
+}
+
+h2 {
+  margin: 0% 0% 2% -3%;
+  font-size: 35px;
+}
+
+.rounded.img-fluid {
+  margin-top: -2%;
+  border: 3px solid #2f4156;
+  border-radius: 60px;
+}
+
+.profile-card {
+  min-height: 580px;
+  height: auto;
+  font-size: 25px;
+  border-radius: 35px;
+  background-color: #c8d9e6;
+  padding: 5% 1% 0% 12%;
+}
+
+.user-name {
+  margin: 3% 0% 5% 0%;
+  font-size: 35px;
+}
+
+.log-out {
+  margin: 1% 0% 0% 0%;
+}
+
+.settings.navigation-link,
+.log-out.navigation-link {
+  font-size: 28px;
+}
+
+.welcome-message {
+  margin: 1% 0% 0% 0%;
+  font-size: 35px;
+}
+
+.cards {
+  margin: 3% 3% 0% 3%;
+  padding: 3%;
+  background-color: #c8d9e6;
+  border-radius: 30px;
+}
