@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Goal cards</title>
+
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./settings.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4"
+        crossorigin="anonymous"></script>
+
+    <section class="page-container">
+        <div class="row">
+            <header>
+                <div class="navigation-item">
+                    <a href="./goalCards.html" class="navigation-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                            class="bi bi-clipboard-data" viewBox="0 0 16 16">
+                            <path
+                                d="M4 11a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0v-1zm6-4a1 1 0 1 1 2 0v5a1 1 0 1 1-2 0V7zM7 9a1 1 0 0 1 2 0v3a1 1 0 1 1-2 0V9z" />
+                            <path
+                                d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z" />
+                            <path
+                                d="M9.5 1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5h3zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3z" />
+                        </svg>
+                    </a>
+                    <span><a href="./goalCards.html" class="navigation-link">Goal cards</a></span>
+                </div>
+
+                <div class="navigation-item">
+                    <a href="./schedule.html" class="navigation-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                            class="bi bi-calendar2-week" viewBox="0 0 16 16">
+                            <path
+                                d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM2 2a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1H2z" />
+                            <path
+                                d="M2.5 4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5H3a.5.5 0 0 1-.5-.5V4zM11 7.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm-3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm-5 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1z" />
+                        </svg>
+                    </a>
+                    <span><a href="./schedule.html" class="navigation-link">Schedule</a></span>
+                </div>
+
+                <div class="navigation-item">
+                    <a href="./todoList.html" class="navigation-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" fill="currentColor"
+                            class="bi bi-card-checklist" viewBox="0 0 16 16">
+                            <path
+                                d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h13zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2h-13z" />
+                            <path
+                                d="M7 5.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5zm-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 1 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0zM7 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5zm-1.496-.854a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0l-.5-.5a.5.5 0 0 1 .708-.708l.146.147 1.146-1.147a.5.5 0 0 1 .708 0z" />
+                        </svg>
+                    </a>
+                    <span><a href="./todoList.html" class="navigation-link">Todo list</a></span>
+                </div>
+
+                <h1>LifeBoard</h1>
+
+                <input class="form-control" type="text" value="Search your tasks..." aria-label="readonly input example"
+                    readonly>
+
+                <div class="profile-icon">
+                    <a href="./profilePage.html" class="profile-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30"
+                            height="30" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+                            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                            <path fill-rule="evenodd"
+                                d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="house-icon">
+                    <a href="./index.html"><svg class="flex-shrink-0" xmlns="http://www.w3.org/2000/svg" width="70"
+                            height="30" fill="#06141B" class="bi bi-house-fill" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="m8 3.293 6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293l6-6zm5-.793V6l-2-2V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5z" />
+                            <path fill-rule="evenodd"
+                                d="M7.293 1.5a1 1 0 0 1 1.414 0l6.647 6.646a.5.5 0 0 1-.708.708L8 2.207 1.354 8.854a.5.5 0 1 1-.708-.708L7.293 1.5z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="log-out">
+                    <a href="./loginPage.html" class="navigation-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
+                            class="bi bi-box-arrow-right" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0v2z" />
+                            <path fill-rule="evenodd"
+                                d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z" />
+                        </svg>
+                    </a>
+                    <span><a href="./loginPage.html" class="navigation-link">Log out</a></span>
+                </div>
+            </header>
+            <div class="col-md-3"></div>
+
+            <div class="col-9">
+                <div class="settings-container">
+                    <div class="personal-info">
+                        <h2>Personal information</h2>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="username" class="form-label fw-bold mb-1">Name</label>
+                                <input type="text" class="form-control" id="username" placeholder="Input your name">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-bold mb-1">Email address</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your@gmail.com">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="change-password">
+                        <div class="d-flex gap-2 align-items-center">
+                            <label for="Password" class="form-label fw-bold mb-1">Password</label>
+                            <input type="password" class="form-control" value="placeholder" disabled>
+                            <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#changePasswordModal">
+                                Change
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="preferences">
+                        <h2>Preferences</h2>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold mb-2">Theme</label>
+                                <div class="dropdown">
+                                    <button class="btn btn-light dropdown-toggle w-100 text-start" type="button"
+                                        data-bs-toggle="dropdown"
+                                        style="background-color: white; border: 1px solid #ced4da;"><span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                fill="currentColor" class="bi bi-sun" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z" />
+                                            </svg>
+                                        </span> Light
+                                    </button>
+                                    <ul class="dropdown-menu w-100">
+                                        <li><button class="dropdown-item" type="button"><span><svg
+                                                        xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                        fill="currentColor" class="bi bi-sun" viewBox="0 0 16 16">
+                                                        <path
+                                                            d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z" />
+                                                    </svg></span> Light</button></li>
+                                        <li><button class="dropdown-item" type="button"><span><svg
+                                                        xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                        fill="currentColor" class="bi bi-sun-fill" viewBox="0 0 16 16">
+                                                        <path
+                                                            d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z" />
+                                                    </svg></span> Dark</button></li>
+                                        <li><button class="dropdown-item" type="button"><span><svg
+                                                        xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                        fill="currentColor" class="bi bi-pc-display"
+                                                        viewBox="0 0 16 16">
+                                                        <path
+                                                            d="M8 1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V1Zm1 13.5a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0Zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0ZM9.5 1a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5ZM9 3.5a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 0-1h-5a.5.5 0 0 0-.5.5ZM1.5 2A1.5 1.5 0 0 0 0 3.5v7A1.5 1.5 0 0 0 1.5 12H6v2h-.5a.5.5 0 0 0 0 1H7v-4H1.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H7V2H1.5Z" />
+                                                    </svg></span> System</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold mb-2">Language</label>
+                                <div class="dropdown">
+                                    <button class="btn btn-light dropdown-toggle w-100 text-start" type="button"
+                                        data-bs-toggle="dropdown"
+                                        style="background-color: white; border: 1px solid #ced4da;">
+                                        🇬🇧 English
+                                    </button>
+                                    <ul class="dropdown-menu w-100">
+                                        <li><button class="dropdown-item" type="button">🇬🇧 English</button></li>
+                                        <li><button class="dropdown-item" type="button">🇷🇺 Русский</button></li>
+                                        <li><button class="dropdown-item" type="button">🇪🇸 Español</button></li>
+                                        <li><button class="dropdown-item" type="button">🇫🇷 Français</button></li>
+                                        <li><button class="dropdown-item" type="button">🇩🇪 Deutsch</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold mb-2">Timezone</label>
+                                <div class="dropdown">
+                                    <button class="btn btn-light dropdown-toggle w-100 text-start" type="button"
+                                        data-bs-toggle="dropdown"
+                                        style="background-color: white; border: 1px solid #ced4da;">
+                                        <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                                fill="currentColor" class="bi bi-clock" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z" />
+                                                <path
+                                                    d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z" />
+                                            </svg></span> UTC+03:00 (Moscow)
+                                    </button>
+                                    <ul class="dropdown-menu w-100" style="max-height: 250px; overflow-y: auto;">
+                                        <li><button class="dropdown-item" type="button">UTC-12:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-11:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-10:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-09:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-08:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-07:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-06:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-05:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-04:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-03:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-02:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC-01:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+00:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+01:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+02:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+03:00 (Moscow)</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+04:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+05:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+06:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+07:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+08:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+09:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+10:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+11:00</button></li>
+                                        <li><button class="dropdown-item" type="button">UTC+12:00</button></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="connected-accounts">
+                                <h2>Connected Accounts</h2>
+                                <div class="account-item" style="font-size: 24px;"><span><svg
+                                            xmlns="http://www.w3.org/2000/svg" width="30" height="30"
+                                            fill="currentColor" class="bi bi-git" viewBox="0 0 16 16">
+                                            <path
+                                                d="M15.698 7.287 8.712.302a1.03 1.03 0 0 0-1.457 0l-1.45 1.45 1.84 1.84a1.223 1.223 0 0 1 1.55 1.56l1.773 1.774a1.224 1.224 0 0 1 1.267 2.025 1.226 1.226 0 0 1-2.002-1.334L8.58 5.963v4.353a1.226 1.226 0 1 1-1.008-.036V5.887a1.226 1.226 0 0 1-.666-1.608L5.093 2.465l-4.79 4.79a1.03 1.03 0 0 0 0 1.457l6.986 6.986a1.03 1.03 0 0 0 1.457 0l6.953-6.953a1.031 1.031 0 0 0 0-1.457" />
+                                        </svg></span> GitHub</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="devices">
+                                <h2>Devices</h2>
+                                <div class="device-item">iPhone 15 Pro</div>
+                                <div class="device-item">iPad 12</div>
+                                <div class="device-item">RedmeBook 15</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

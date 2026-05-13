@@ -1,0 +1,183 @@
+html {
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ol,
+ul {
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-family: "League Spartan", sans-serif;
+}
+
+.lato-light-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.page-container {
+    margin: 0 auto;
+    padding-top: 1%;
+    padding-left: 1%;
+    padding-right: 1%;
+    padding-bottom: 100px;
+    max-width: 1600p;
+    height: auto;
+    min-height: 744px;
+    color: #06141B;
+    background-color: #F2f2f2;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid white;
+    padding-bottom: 15px;
+    margin: 0% 0% 2% 1%;
+
+}
+
+.navigation-item {
+    margin: 1% 2% 0% 0%;
+    font-size: 20px;
+
+}
+
+.navigation-link {
+    color: #06141B;
+    text-decoration: none;
+}
+
+h1 {
+    margin: 1% 1% 0% 2%;
+    font-size: 35px;
+    color: #06141B;
+}
+
+.form-control {
+    margin: 1% 0% 0% 2.5%;
+    width: auto;
+    min-width: 42%;
+    border-radius: 30px;
+}
+
+.profile-icon {
+    margin: 1% 0% 0% 2%;
+    color: #06141B;
+}
+
+.house-icon {
+    margin: 1% 0% 0% 0%;
+}
+
+.log-out {
+    margin: 1% 0% 0% 0%;
+    font-size: 20px;
+}
+
+.settings-container {
+    margin: 0% 1% 0% 1%;
+    padding: 1.5% 2% 1% 2%;
+    background-color: #c8d9e6;
+    border-radius: 30px;
+}
+
+.settings-container h2 {
+    font-size: bold 28px;
+    color: #06141B;
+}
+
+.form-label.fw-bold.mb-1 {
+    padding-top: 1.5%;
+}
+
+.personal-info,
+.change-password,
+.preferences {
+    width: 100%;
+    margin: 0;
+}
+
+.change-password,
+.preferences,
+.connected-accounts,
+.devices {
+    margin-top: 2%;
+}
+
+.connected-accounts,
+.devices {
+    margin: 0;
+    padding: 6% 5% 1% 5%;
+}
+
+.connected-accounts h2,
+.devices h2 {
+    margin-bottom: 10px;
+    color: #06141B;
+}
+
+.account-item,
+.device-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 16px;
+    color: #06141B;
+}
+
+.account-item:last-child,
+.device-item:last-child {
+    border-bottom: none;
+}
+
+.form-control:disabled {
+    background-color: white !important;
+}
+
+.btn-outline-primary {
+    background-color: #F2f2f2;
+    border-radius: 15px;
+    padding: 12px;
+    color: #06141B;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin: 1% 0% 0% 2%;
+    transition: all 0.2s;
+}
+
+.btn-outline-primary:hover {
+    background-color:#5695b4;
+     box-shadow: 0 0 0 3px #5695b4 !important;
+    border-color: #88a9e2;
+}
